@@ -14,4 +14,4 @@ Welcome to the study wiki!
 * 용어1
 * 용어2
    * 용어2-1
-#문서링크
+# 문서링크
